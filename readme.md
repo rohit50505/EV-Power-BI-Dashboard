@@ -1,62 +1,76 @@
-* #### EV Power BI Dashboard
+# ⚡ EV Power BI Dashboard
 
+An interactive Power BI dashboard analyzing Electric Vehicle sales trends, EV penetration, manufacturer performance, and future outlook in India.
 
+---
 
-An interactive Power BI dashboard analyzing Electric Vehicle sales trends, penetration, and future outlook in India.
+## 📊 Dashboard Pages
 
+### 1. Executive Overview
+- Total EV sales overview
+- Monthly EV sales trend
+- EV penetration by state
+- Vehicle category distribution
 
+### 2. Sales Insights
+- Top EV makers sales trend
+- Best performing states
+- Bottom performing states
+- EV growth analysis
 
-* ###### Dashboard Pages
+### 3. Future Outlook
+- Key findings
+- Business recommendations
+- Problems identified
+- Future EV market outlook
 
-\- Executive Overview
+---
 
-\- Sales Insights
+## ✨ Features
 
-\- Future Outlook
+- Interactive slicers and filters
+- KPI cards and trend analysis
+- State-wise EV penetration insights
+- Manufacturer sales comparison
+- Clean dark-green dashboard theme
+- Forecast and recommendation analysis
 
+---
 
+## 🛠️ Tools & Technologies Used
 
-* ###### Features
+- Power BI
+- DAX
+- Data Visualization
+- Power Query
 
-\- KPI Cards
+---
 
-\- Sales Trends
+## 📸 Dashboard Screenshots
 
-\- State-wise EV Penetration
+### Executive Overview
+![Executive Overview](Screenshot%202026-05-15%20171318.png)
 
-\- Vehicle Category Analysis
+### Sales Insights
+![Sales Insights](Screenshot%202026-05-15%20171312.png)
 
-\- Forecast \& Recommendations
+### Future Outlook
+![Future Outlook](Screenshot%202026-05-15%20171300.png)
 
+---
 
+## 📁 Project File
 
-* ###### Tools Used
+- `EV_Power_BI_Dashboard.pbix`
 
-\- Power BI
+---
 
-\- DAX
+## 🚀 Project Objective
 
-\- Data Visualization
+The goal of this project is to analyze Electric Vehicle adoption trends in India and provide meaningful business insights using interactive visualizations and dashboard storytelling.
 
+---
 
+## 👨‍💻 Author
 
-* ###### Screenshots
-
-
-
-\### Executive Overview
-
-!\[Overview](overview.png)
-
-
-
-\### Sales Insights
-
-!\[Sales Insights](sales\_insights.png)
-
-
-
-\### Future Outlook
-
-!\[Future Outlook](future\_outlook.png)
-
+Rohit Yadav
